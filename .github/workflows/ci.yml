@@ -25,7 +25,7 @@ jobs:
             directory: client
           - name: Server
             directory: server
-    uses: RAMEN-Suite/ramen-workflows/.github/workflows/node-ci.yml@052bd3de631153d42e86a32e27fdb28fbe82f0dc # v0.2.12
+    uses: RAMEN-Suite/ramen-workflows/.github/workflows/node-ci.yml@76f970ba6d65cb2fe80fc405240c414743784369 # v0.2.13
     with:
       working-directory: ${{ matrix.directory }}
       lint-scripts: lint format
@@ -44,7 +44,7 @@ jobs:
             directory: client
           - name: Server
             directory: server
-    uses: RAMEN-Suite/ramen-workflows/.github/workflows/container-check.yml@052bd3de631153d42e86a32e27fdb28fbe82f0dc # v0.2.12
+    uses: RAMEN-Suite/ramen-workflows/.github/workflows/container-check.yml@76f970ba6d65cb2fe80fc405240c414743784369 # v0.2.13
     with:
       name: ${{ matrix.directory }}
       dockerfile: ${{ matrix.directory }}/Dockerfile
@@ -54,7 +54,7 @@ jobs:
 
   supply-chain:
     name: CI
-    uses: RAMEN-Suite/ramen-workflows/.github/workflows/supply-chain.yml@052bd3de631153d42e86a32e27fdb28fbe82f0dc # v0.2.12
+    uses: RAMEN-Suite/ramen-workflows/.github/workflows/supply-chain.yml@76f970ba6d65cb2fe80fc405240c414743784369 # v0.2.13
     with:
       working-directories: . client server
     permissions:
@@ -62,7 +62,7 @@ jobs:
 
   security:
     name: CI
-    uses: RAMEN-Suite/ramen-workflows/.github/workflows/security.yml@052bd3de631153d42e86a32e27fdb28fbe82f0dc # v0.2.12
+    uses: RAMEN-Suite/ramen-workflows/.github/workflows/security.yml@76f970ba6d65cb2fe80fc405240c414743784369 # v0.2.13
     with:
       semgrep-configs: p/security-audit p/secrets p/nodejs p/nodejsscan p/typescript
       codeql-config-file: ./.github/codeql/codeql-config.yml
@@ -72,7 +72,7 @@ jobs:
 
   config-lint:
     name: Config lint
-    uses: RAMEN-Suite/ramen-workflows/.github/workflows/config-lint.yml@052bd3de631153d42e86a32e27fdb28fbe82f0dc # v0.2.12
+    uses: RAMEN-Suite/ramen-workflows/.github/workflows/config-lint.yml@76f970ba6d65cb2fe80fc405240c414743784369 # v0.2.13
     with:
       dockerfiles: client/Dockerfile server/Dockerfile
     permissions:
