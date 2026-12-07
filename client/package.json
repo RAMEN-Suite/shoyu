@@ -53,7 +53,7 @@
     "@eslint/js": "^10.0.1",
     "@tailwindcss/postcss": "^4.3.0",
     "@types/sprintf-js": "^1.1.4",
-    "angular-eslint": "21.4.0",
+    "angular-eslint": "22.8.0",
     "eslint": "^10.4.1",
     "eslint-config-prettier": "^10.1.8",
     "postcss": "^8.5.15",
