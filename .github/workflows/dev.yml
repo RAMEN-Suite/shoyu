@@ -21,7 +21,7 @@ jobs:
   client-image:
     name: Client image
     needs: [ci]
-    uses: RAMEN-Suite/ramen-workflows/.github/workflows/container-publish.yml@1b2987df41ccb9abeaf4a2750c890077e123fd86 # v0.2.15
+    uses: RAMEN-Suite/ramen-workflows/.github/workflows/container-publish.yml@a1fb9e95cf51cbdbb7b29059878610f59573a506 # v0.2.16
     with:
       name: client
       dockerfile: client/Dockerfile
@@ -39,7 +39,7 @@ jobs:
   server-image:
     name: Server image
     needs: [ci]
-    uses: RAMEN-Suite/ramen-workflows/.github/workflows/container-publish.yml@1b2987df41ccb9abeaf4a2750c890077e123fd86 # v0.2.15
+    uses: RAMEN-Suite/ramen-workflows/.github/workflows/container-publish.yml@a1fb9e95cf51cbdbb7b29059878610f59573a506 # v0.2.16
     with:
       name: server
       dockerfile: server/Dockerfile
@@ -57,7 +57,7 @@ jobs:
   development:
     name: Development
     needs: [client-image, server-image]
-    uses: RAMEN-Suite/ramen-workflows/.github/workflows/deploy-ssh.yml@1b2987df41ccb9abeaf4a2750c890077e123fd86 # v0.2.15
+    uses: RAMEN-Suite/ramen-workflows/.github/workflows/deploy-ssh.yml@a1fb9e95cf51cbdbb7b29059878610f59573a506 # v0.2.16
     with:
       environment: development
       images: >-

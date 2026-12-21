@@ -25,7 +25,7 @@ jobs:
             directory: client
           - name: Server
             directory: server
-    uses: RAMEN-Suite/ramen-workflows/.github/workflows/node-ci.yml@1b2987df41ccb9abeaf4a2750c890077e123fd86 # v0.2.15
+    uses: RAMEN-Suite/ramen-workflows/.github/workflows/node-ci.yml@a1fb9e95cf51cbdbb7b29059878610f59573a506 # v0.2.16
     with:
       working-directory: ${{ matrix.directory }}
       lint-scripts: lint format
@@ -44,7 +44,7 @@ jobs:
             directory: client
           - name: Server
             directory: server
-    uses: RAMEN-Suite/ramen-workflows/.github/workflows/container-check.yml@1b2987df41ccb9abeaf4a2750c890077e123fd86 # v0.2.15
+    uses: RAMEN-Suite/ramen-workflows/.github/workflows/container-check.yml@a1fb9e95cf51cbdbb7b29059878610f59573a506 # v0.2.16
     with:
       name: ${{ matrix.directory }}
       dockerfile: ${{ matrix.directory }}/Dockerfile
@@ -54,7 +54,7 @@ jobs:
 
   supply-chain:
     name: CI
-    uses: RAMEN-Suite/ramen-workflows/.github/workflows/supply-chain.yml@1b2987df41ccb9abeaf4a2750c890077e123fd86 # v0.2.15
+    uses: RAMEN-Suite/ramen-workflows/.github/workflows/supply-chain.yml@a1fb9e95cf51cbdbb7b29059878610f59573a506 # v0.2.16
     with:
       working-directories: . client server
     permissions:
@@ -62,7 +62,7 @@ jobs:
 
   security:
     name: CI
-    uses: RAMEN-Suite/ramen-workflows/.github/workflows/security.yml@1b2987df41ccb9abeaf4a2750c890077e123fd86 # v0.2.15
+    uses: RAMEN-Suite/ramen-workflows/.github/workflows/security.yml@a1fb9e95cf51cbdbb7b29059878610f59573a506 # v0.2.16
     with:
       semgrep-configs: p/security-audit p/secrets p/nodejs p/nodejsscan p/typescript
       codeql-config-file: ./.github/codeql/codeql-config.yml
@@ -72,7 +72,7 @@ jobs:
 
   config-lint:
     name: Config lint
-    uses: RAMEN-Suite/ramen-workflows/.github/workflows/config-lint.yml@1b2987df41ccb9abeaf4a2750c890077e123fd86 # v0.2.15
+    uses: RAMEN-Suite/ramen-workflows/.github/workflows/config-lint.yml@a1fb9e95cf51cbdbb7b29059878610f59573a506 # v0.2.16
     with:
       dockerfiles: client/Dockerfile server/Dockerfile
     permissions:
