@@ -38,7 +38,7 @@
     "marked": "^18.0.5",
     "ngx-markdown": "^21.3.0",
     "primeicons": "^7.0.0",
-    "primeng": "^21.1.9",
+    "primeng": "^22.0.0",
     "remove-accents": "^0.5.0",
     "rxjs": "~7.8.2",
     "sprintf-js": "^1.1.3",
